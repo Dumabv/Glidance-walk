@@ -366,3 +366,12 @@ In the spirit of transparent engineering, we actively track remaining edge cases
 - **Compact Custom Training Sets (`425` & `760` images):** While `glidance_stairs_v1` (`0.739` peak `mAP@0.5`) and `glidance_indoor_v2` (`0.540` `mAP@0.5`) dramatically close the COCO taxonomy gap, scaling to `5,000+` real egocentric smartphone frames (including low-light & wet-floor reflections) will further improve recall on low-contrast stairs and doors.
 - **Monocular Depth on Clear Glass & Mirrors:** Single-camera depth models (`Depth-Anything-V2`) can see through transparent glass partitions; our on-device `17.5–21 kHz` WASM ultrasonic sonar (`ultrasonicSonar.ts`) provides acoustic redundancy at close range, and future versions will fuse acoustic reflection confidence directly into the Rust safety kernel.
 - **Single-Frame Flicker vs. Reaction Speed Trade-off:** As reported by `scripts/ci_video_replay.py`, tight `confirm_frames` maximizes reaction speed on fast obstacles at the cost of occasional 1-frame alert bursts; ongoing tuning balances `confirm_frames` and steering hysteresis for smoother audio narration.
+
+---
+
+## 11. Project Team
+
+This project was developed by:
+- **Coltuc Veaceslav**
+- **Rosca Gabriel**
+- **Bejan Dmitrii**
