@@ -369,7 +369,15 @@ In the spirit of transparent engineering, we actively track remaining edge cases
 
 ---
 
-## 11. Project Team
+## 11. Hackathon Presentation & Live Demo
+
+- **Presentation Deck:** [HACKATON.pdf](https://github.com/Dumabv/Glidance-walk/blob/main/HACKATON.pdf)
+
+During the hackathon pitch, we presented the project with memes to engage the audience and followed up with a **live blindfolded demonstration** — navigating a custom-built obstacle maze using Glidance and successfully completing the course.
+
+---
+
+## 12. Project Team
 
 This project was developed by:
 - **Coltuc Veaceslav**
